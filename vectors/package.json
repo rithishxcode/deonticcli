@@ -1,0 +1,13 @@
+{
+  "name": "attestation-vectors",
+  "private": true,
+  "description": "Independent TypeScript verification of the Merkle correctness vectors",
+  "type": "module",
+  "scripts": {
+    "verify": "tsx verify.ts"
+  },
+  "dependencies": {
+    "tsx": "^4",
+    "viem": "^2"
+  }
+}

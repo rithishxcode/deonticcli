@@ -1,0 +1,32 @@
+{
+  "version": "1",
+  "chain_id": 84532,
+  "attestation": {
+    "ledger_root": "0x09ba0b4b74d81720b85e62c5cd707cb40bc3e8941c1a1fab913f5a739a04f827",
+    "chain_root": "0x8a079c80119c606a60e6a6e2da745dcbe027a16324a10c0d7e8f532edd0804f2",
+    "match_result_root": "0x5c6bccfe9a58e6c83b4ab5cfa0fdaa65b1605154aa7be328c10dc754bf4e655d",
+    "block_number": 22000000,
+    "block_timestamp": 1751700000,
+    "matched": false,
+    "discrepancy_count": 1
+  },
+  "match": {
+    "mode": "entity",
+    "matched": false,
+    "ledger_total": 3625750000,
+    "chain_total": 3575750000,
+    "aggregate_delta": -50000000,
+    "discrepancies": [
+      {
+        "entity_id": "cust_003",
+        "asset": "USDC",
+        "ledger_amount": 125250000,
+        "chain_amount": 75250000,
+        "delta": -50000000
+      }
+    ]
+  },
+  "signer": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+  "signature": "0x243994949d535fef06e1174dca631917cf109047a1abc031d06fe857ae525c7e36e7cb6f58ec74348ee9f3bf60c292aebf5b16ac59efddbd1746586e8aaad81b1b",
+  "generated_at": "2026-07-07T10:17:09.814696Z"
+}

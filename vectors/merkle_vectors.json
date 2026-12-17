@@ -1,0 +1,88 @@
+{
+  "description": "5 canonical entries (odd count exercises node promotion). leaf = keccak256(abi.encode(keccak256(entity_id), keccak256(asset), uint256 amount, uint256 timestamp)); pairs are sorted before hashing.",
+  "entries": [
+    {
+      "entity_id": "cust_001",
+      "asset": "USDC",
+      "amount": 1523407000,
+      "timestamp": 1751600000
+    },
+    {
+      "entity_id": "cust_002",
+      "asset": "USDC",
+      "amount": 250000000000,
+      "timestamp": 1751600000
+    },
+    {
+      "entity_id": "cust_003",
+      "asset": "USDC",
+      "amount": 1,
+      "timestamp": 1751600000
+    },
+    {
+      "entity_id": "cust_004",
+      "asset": "USDC",
+      "amount": 0,
+      "timestamp": 1751600000
+    },
+    {
+      "entity_id": "cust_005",
+      "asset": "USDC",
+      "amount": 42000000,
+      "timestamp": 1751600000
+    }
+  ],
+  "leaf_hashes": [
+    "0xcb3330ab89a285e5d950131e0b5e927392620b21e6e5a5f2c98a21293be7154f",
+    "0xfe95fb3f6f166eed5026eff39509a1f667db65cccdaa097cc619a01f4921dc71",
+    "0xbf40e2c2b116827593706558399dbb13dc05041e643e8e2eadef8cc43f9d3c8f",
+    "0x92f56497d8667e7aa6ca8cb0cec0baba600b46a92f401bf01c85fe182da24a9b",
+    "0x4e18dd7eba4b80d6db98bf928b1e3dd7ae90117cd2adec9904ccd82c8cbe19a1"
+  ],
+  "root": "0x6c6c43005219c9350f27a059aa9199db6ed1538fdeb4e62b0a6446ae5d960e9d",
+  "proofs": [
+    {
+      "entity_id": "cust_001",
+      "leaf": "0xcb3330ab89a285e5d950131e0b5e927392620b21e6e5a5f2c98a21293be7154f",
+      "siblings": [
+        "0xfe95fb3f6f166eed5026eff39509a1f667db65cccdaa097cc619a01f4921dc71",
+        "0xe925059d3733647bffa3efeb37825749cb2b8c160432b88688e977226897990a",
+        "0x4e18dd7eba4b80d6db98bf928b1e3dd7ae90117cd2adec9904ccd82c8cbe19a1"
+      ]
+    },
+    {
+      "entity_id": "cust_002",
+      "leaf": "0xfe95fb3f6f166eed5026eff39509a1f667db65cccdaa097cc619a01f4921dc71",
+      "siblings": [
+        "0xcb3330ab89a285e5d950131e0b5e927392620b21e6e5a5f2c98a21293be7154f",
+        "0xe925059d3733647bffa3efeb37825749cb2b8c160432b88688e977226897990a",
+        "0x4e18dd7eba4b80d6db98bf928b1e3dd7ae90117cd2adec9904ccd82c8cbe19a1"
+      ]
+    },
+    {
+      "entity_id": "cust_003",
+      "leaf": "0xbf40e2c2b116827593706558399dbb13dc05041e643e8e2eadef8cc43f9d3c8f",
+      "siblings": [
+        "0x92f56497d8667e7aa6ca8cb0cec0baba600b46a92f401bf01c85fe182da24a9b",
+        "0x63f3c94cc611d6442802d96677a3d3a844c7551d3dd1360d66e348b49e8a18c2",
+        "0x4e18dd7eba4b80d6db98bf928b1e3dd7ae90117cd2adec9904ccd82c8cbe19a1"
+      ]
+    },
+    {
+      "entity_id": "cust_004",
+      "leaf": "0x92f56497d8667e7aa6ca8cb0cec0baba600b46a92f401bf01c85fe182da24a9b",
+      "siblings": [
+        "0xbf40e2c2b116827593706558399dbb13dc05041e643e8e2eadef8cc43f9d3c8f",
+        "0x63f3c94cc611d6442802d96677a3d3a844c7551d3dd1360d66e348b49e8a18c2",
+        "0x4e18dd7eba4b80d6db98bf928b1e3dd7ae90117cd2adec9904ccd82c8cbe19a1"
+      ]
+    },
+    {
+      "entity_id": "cust_005",
+      "leaf": "0x4e18dd7eba4b80d6db98bf928b1e3dd7ae90117cd2adec9904ccd82c8cbe19a1",
+      "siblings": [
+        "0xc5bf2184fbf0d36b07e7d92139358bac89f61b726e9462d4d8e3f216096ddce8"
+      ]
+    }
+  ]
+}

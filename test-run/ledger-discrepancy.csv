@@ -1,0 +1,4 @@
+entity_id,asset,amount,timestamp
+cust_001,USDC,1000.50,1751700000
+cust_002,USDC,2500,1751700000
+cust_003,USDC,125.25,1751700000

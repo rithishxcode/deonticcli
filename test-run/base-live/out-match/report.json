@@ -1,0 +1,24 @@
+{
+  "version": "1",
+  "chain_id": 8453,
+  "attestation": {
+    "ledger_root": "0x7a666bb7bae1dfb4920586bd1298b739f28006358e99cfc3d336d2056d20efb7",
+    "chain_root": "0xbc5603e3044ac59d1810d375d886da8c6328b3bbce0d75fa5a17eb1f52d4eef4",
+    "match_result_root": "0x620eb0d488740e2f60e10553c2b4410779e82550bb4e37e6a381fff61758c2a2",
+    "block_number": 48397078,
+    "block_timestamp": 1783583503,
+    "matched": true,
+    "discrepancy_count": 0
+  },
+  "match": {
+    "mode": "aggregate",
+    "matched": true,
+    "ledger_total": 807378483673,
+    "chain_total": 807378483673,
+    "aggregate_delta": 0,
+    "discrepancies": []
+  },
+  "signer": "0x4e902cc413ab0ed8b9852effbf4e5132edf7c0ad",
+  "signature": "0x04f3425f3815ba45cfd9e6e3148f4816bbc3125fb387436ad8baf059feec4c4659db454ab3657f31961d5d15b662a048c53d1d24b9f1a86d42d3a652df05013f1b",
+  "generated_at": "2026-07-09T07:52:55.616988Z"
+}

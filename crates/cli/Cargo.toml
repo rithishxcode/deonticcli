@@ -1,0 +1,20 @@
+[package]
+name = "attestation-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "attest"
+path = "src/main.rs"
+
+[dependencies]
+attestation-core = { path = "../core" }
+attestation-ledger-adapter = { path = "../ledger-adapter" }
+attestation-chain-reader = { path = "../chain-reader" }
+attestation-report = { path = "../report" }
+alloy-primitives.workspace = true
+clap.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+anyhow = "1"
